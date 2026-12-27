@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Adel Husain | Electrical Engineering to Data Science</title>
+<meta name="description" content="Portfolio of Mohamed Adel Husain, transitioning from Electrical Engineering to Data Science.">
+<meta property="og:title" content="Mohamed Adel Husain | Portfolio">
+<meta property="og:description" content="Transitioning from Electrical Engineering to Data Science.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF9F3;--surface:#fff;--text:#14243D;--line:#14243D;--accent:#805306;--tint:#E7ECF4;--navy:#14243D;--amber:#E5A53A;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0E192C;--surface:#17263F;--text:#F1F0EA;--line:#A9B6CE;--accent:#F2BC5C;--tint:#1E3150;--navy:#081120;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05}
+h1{font-size:clamp(3rem,10vw,6.5rem)}
+h2{font-size:clamp(2rem,5vw,2.75rem);margin-bottom:1.5rem}
+h3{font-size:1.5rem}
+a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1040px,100% - 2rem);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:var(--surface);padding:.5rem;z-index:9}
+header{position:sticky;top:0;background:var(--bg);border-bottom:2px solid var(--line);z-index:5}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;align-items:center;padding:.6rem 0}
+nav a{color:var(--text);text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;cursor:pointer}
+#theme{margin-left:auto;background:var(--surface);border:2px solid var(--line);border-radius:4px;padding:.2rem .7rem}
+.hero{padding:clamp(3.5rem,10vw,7rem) 0}
+.role{font-size:clamp(1.25rem,3vw,1.6rem);color:var(--accent);font-weight:600;margin:.75rem 0 1.25rem}
+.welcome{max-width:38rem;margin-bottom:2rem}
+.btn{display:inline-block;background:var(--amber);color:#14243D;border:2px solid #14243D;box-shadow:4px 4px 0 var(--line);padding:.7rem 1.4rem;font-weight:600;text-decoration:none}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}
+section{padding:3rem 0}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:.75rem}
+.panel{border:3px solid var(--line);background:var(--surface);padding:1.25rem;grid-column:span 2}
+.panel:nth-child(1){grid-column:span 4;background:var(--tint)}
+.panel:nth-child(4){grid-column:span 6}
+.panel h3{margin-bottom:.5rem}
+.panel:nth-child(3){background:var(--amber);color:#14243D;border-color:#14243D}
+.board{display:grid;grid-template-columns:repeat(3,1fr);background:var(--navy);border:3px solid var(--line);padding:.5rem;gap:.5rem}
+.board button{background:none;color:#fff;border:2px solid #52678B;padding:.6rem .25rem;font:600 clamp(1rem,3vw,1.35rem)/1.15 "Barlow Condensed",sans-serif}
+.board button:hover{border-color:#E5A53A}
+.board b{display:block;font-size:2.5rem;color:#F2BC5C}
+.board button[aria-pressed="true"]{background:#E5A53A;border-color:#E5A53A;color:#14243D}
+.board button[aria-pressed="true"] b{color:#14243D}
+#status{margin:.75rem 0}
+.fixture{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;border-bottom:2px solid var(--line);padding:1.1rem 0}
+.fixture[hidden]{display:none}
+.badge{width:3.5rem;height:3.5rem;display:grid;place-items:center;border:2px solid var(--line);border-radius:50%;font:700 1.25rem "Barlow Condensed",sans-serif}
+.data .badge{background:var(--amber);color:#14243D}
+.fixture div{flex:1;min-width:11rem}
+.fixture button{background:var(--surface);border:2px solid var(--line);padding:.4rem 1rem;font-weight:600}
+.fixture button:hover{background:var(--tint)}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:2.5rem}
+ul{list-style:none}
+li{padding:.8rem 0;border-bottom:1px solid var(--line)}
+blockquote{border:3px solid var(--line);background:var(--tint);padding:clamp(1.5rem,5vw,3rem);font:600 clamp(1.6rem,4vw,2.4rem)/1.2 "Barlow Condensed",sans-serif}
+blockquote footer{font:400 1.0625rem "Source Sans 3",sans-serif;margin-top:1rem}
+.site-end{border-top:2px solid var(--line);margin-top:2rem}
+dialog{margin:auto;width:min(600px,100% - 2rem);background:var(--surface);color:var(--text);border:3px solid var(--line);padding:1.5rem}
+dialog::backdrop{background:rgb(8 17 32 / .7)}
+dialog h2{margin:1rem 0}
+#close{background:var(--bg);border:2px solid var(--line);padding:.3rem .9rem}
+@media(max-width:700px){.two{grid-template-columns:1fr}.strip .panel{grid-column:1/-1}}
+@media(max-width:600px){dialog{width:100%;height:100%;max-width:100%;max-height:100%;border:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+  <div class="hero">
+    <h1>MOHAMED ADEL HUSAIN</h1>
+    <p class="role">Transitioning from Electrical Engineering to Data Science</p>
+    <p class="welcome">Welcome in—take your time exploring how I bring electrical engineering precision into data science, from power systems to Python analysis.</p>
+    <a class="btn" href="#projects">See my projects</a>
+  </div>
+
+  <section id="about" aria-labelledby="about-h">
+    <h2 id="about-h">About my journey</h2>
+    <div class="strip">
+      <article class="panel">
+        <h3>Best of both worlds</h3>
+        <p>Transitioning from Electrical Engineering to Data Science, bringing an electrical engineering background into Python and data analysis.</p>
+      </article>
+      <article class="panel">
+        <h3>The foundation</h3>
+        <p>B.Sc. in Electrical Engineering, Bahrain Polytechnic (2026).</p>
+      </article>
+      <article class="panel">
+        <h3>The new skills</h3>
+        <p>General Assembly Data Science Bootcamp.</p>
+      </article>
+      <article class="panel">
+        <h3>Off the clock</h3>
+        <p>Outside study and work, I enjoy watching football, talking to friends, watching movies and reading comics.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+    <div class="board" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all" aria-pressed="true"><b>6</b>All</button>
+      <button type="button" data-filter="ee" aria-pressed="false"><b>4</b>Electrical Engineering</button>
+      <button type="button" data-filter="data" aria-pressed="false"><b>2</b>Data Science</button>
+    </div>
+    <p id="status" role="status">Showing 6 projects</p>
+    <div id="list"></div>
+    <noscript><p>4 Electrical Engineering projects and 2 Data Science projects. Details are coming soon.</p></noscript>
+  </section>
+
+  <section id="experience" class="two">
+    <div>
+      <h2>Experience</h2>
+      <ul>
+        <li>General Assembly Data Science Bootcamp</li>
+        <li>Empower Summer Intern at Bapco Energies</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <ul>
+        <li>B.Sc. in Electrical Engineering, Bahrain Polytechnic (2026)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-label="Quote">
+    <blockquote>
+      <p>"Without data, you're just another person with an opinion."</p>
+      <footer>— W. Edwards Deming</footer>
+    </blockquote>
+  </section>
+</main>
+
+<footer id="contact" class="site-end">
+  <section class="wrap">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:mohammedadelhusain04@gmail.com">mohammedadelhusain04@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/mohamed-husain-">linkedin.com/in/mohamed-husain-</a></p>
+    <p>GitHub: <a href="https://github.com/MohammedAdel-10">github.com/MohammedAdel-10</a></p>
+  </section>
+</footer>
+
+<dialog id="popup" aria-labelledby="popup-title">
+  <button id="close" type="button">Close</button>
+  <h2 id="popup-title"></h2>
+  <p id="popup-type"></p>
+  <p id="popup-details"></p>
+</dialog>
+
+<script>
+// Fill in your projects here: change "title" and "details". Keep each "id" (it is the #link).
+const projects = [
+  {id:"project-ee-a", type:"ee", title:"Electrical project, title to come", details:"Details coming soon."},
+  {id:"project-ee-b", type:"ee", title:"Electrical project, title to come", details:"Details coming soon."},
+  {id:"project-ee-c", type:"ee", title:"Electrical project, title to come", details:"Details coming soon."},
+  {id:"project-ee-d", type:"ee", title:"Electrical project, title to come", details:"Details coming soon."},
+  {id:"project-data-a", type:"data", title:"Data project, title to come", details:"Details coming soon."},
+  {id:"project-data-b", type:"data", title:"Data project, title to come", details:"Details coming soon."}
+];
+const names = {ee:"Electrical Engineering", data:"Data Science"};
+const $ = s => document.querySelector(s);
+const popup = $("#popup");
+
+projects.forEach(p => {
+  const row = document.createElement("article");
+  row.className = "fixture " + p.type;
+  row.innerHTML = `<span class="badge" aria-hidden="true">${p.type === "ee" ? "EE" : "DS"}</span><div><h3></h3><p>${names[p.type]}</p></div><button type="button">View details</button>`;
+  row.querySelector("h3").textContent = p.title;
+  row.querySelector("button").onclick = () => { location.hash = p.id; };
+  $("#list").append(row);
+});
+
+document.querySelectorAll("[data-filter]").forEach(button => {
+  button.onclick = () => {
+    const filter = button.dataset.filter;
+    document.querySelectorAll("[data-filter]").forEach(b => b.setAttribute("aria-pressed", b === button));
+    let count = 0;
+    document.querySelectorAll(".fixture").forEach(row => {
+      row.hidden = filter !== "all" && !row.classList.contains(filter);
+      if (!row.hidden) count++;
+    });
+    $("#status").textContent = `Showing ${count} projects`;
+  };
+});
+
+function openFromHash() {
+  const p = projects.find(x => "#" + x.id === location.hash);
+  if (!p) { if (popup.open) popup.close(); return; }
+  $("#popup-title").textContent = p.title;
+  $("#popup-type").textContent = names[p.type];
+  $("#popup-details").textContent = p.details;
+  if (!popup.open) popup.showModal();
+}
+popup.addEventListener("close", () => {
+  if (projects.some(p => "#" + p.id === location.hash)) history.replaceState(null, "", location.pathname + location.search);
+});
+$("#close").onclick = () => popup.close();
+addEventListener("hashchange", openFromHash);
+openFromHash();
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  $("#theme").textContent = theme === "dark" ? "Light mode" : "Dark mode";
+}
+let saved;
+try { saved = localStorage.getItem("theme"); } catch (e) {}
+setTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+$("#theme").onclick = () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+};
+</script>
+</body>
+</html>
